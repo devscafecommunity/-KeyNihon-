@@ -1,0 +1,341 @@
+{
+  "version": "1.0.0",
+  "words": [
+    {
+      "id": "w_mizu_001", "lesson": 1, "jlpt": "N5", "pos": "noun", "scriptType": "kanji_kana",
+      "forms": {"kanji": "水", "hiragana": "みず", "katakana": null, "romaji": ["mizu"], "preferredDisplay": "水"},
+      "meanings": {"pt": "água", "en": "water"},
+      "context": {"sentence": "___ を ください。", "gapSentence": "___ を ください。", "targetSlot": "word", "note": "Pedir um copo de água."},
+      "ime": {"guidedKeys": ["m", "i", "z", "u"], "candidatePool": ["水", "火", "木"], "homophones": [], "distractorKana": ["みす", "みづ"]},
+      "hints": {"radical": "三 pontos de água à esquerda", "note": "Um dos kanjis mais básicos do japonês."}
+    },
+    {
+      "id": "w_hi_001", "lesson": 1, "jlpt": "N5", "pos": "noun", "scriptType": "kanji_kana",
+      "forms": {"kanji": "火", "hiragana": "ひ", "katakana": null, "romaji": ["hi"], "preferredDisplay": "火"},
+      "meanings": {"pt": "fogo", "en": "fire"},
+      "context": {"sentence": "___ に 気をつけて。", "gapSentence": "___ に 気をつけて。", "targetSlot": "word", "note": "Cuidado com o fogo."},
+      "ime": {"guidedKeys": ["h", "i"], "candidatePool": ["火", "水", "木"], "homophones": [], "distractorKana": ["び"]},
+      "hints": {"radical": "chamas estilizadas", "note": "Parece duas chamas a arder."}
+    },
+    {
+      "id": "w_ki_001", "lesson": 1, "jlpt": "N5", "pos": "noun", "scriptType": "kanji_kana",
+      "forms": {"kanji": "木", "hiragana": "き", "katakana": null, "romaji": ["ki"], "preferredDisplay": "木"},
+      "meanings": {"pt": "árvore", "en": "tree"},
+      "context": {"sentence": "大きい ___ が あります。", "gapSentence": "大きい ___ が あります。", "targetSlot": "word", "note": "Há uma árvore grande."},
+      "ime": {"guidedKeys": ["k", "i"], "candidatePool": ["木", "水", "火"], "homophones": [], "distractorKana": ["ぎ"]},
+      "hints": {"radical": "tronco com raízes e ramos", "note": "Pictograma de uma árvore."}
+    },
+    {
+      "id": "w_inu_001", "lesson": 1, "jlpt": "N5", "pos": "noun", "scriptType": "kanji_kana",
+      "forms": {"kanji": "犬", "hiragana": "いぬ", "katakana": null, "romaji": ["inu"], "preferredDisplay": "犬"},
+      "meanings": {"pt": "cão", "en": "dog"},
+      "context": {"sentence": "この ___ は かわいい。", "gapSentence": "この ___ は かわいい。", "targetSlot": "word", "note": "Este cão é fofo."},
+      "ime": {"guidedKeys": ["i", "n", "u"], "candidatePool": ["犬", "大", "太"], "homophones": [], "distractorKana": ["いね"]},
+      "hints": {"radical": "parecido com 大 (grande) + ponto", "note": "O ponto extra distingue de 大."}
+    },
+    {
+      "id": "w_tsuki_001", "lesson": 2, "jlpt": "N5", "pos": "noun", "scriptType": "kanji_kana",
+      "forms": {"kanji": "月", "hiragana": "つき", "katakana": null, "romaji": ["tsuki"], "preferredDisplay": "月"},
+      "meanings": {"pt": "lua / mês", "en": "moon / month"},
+      "context": {"sentence": "今夜の ___ は きれいだ。", "gapSentence": "今夜の ___ は きれいだ。", "targetSlot": "word", "note": "A lua de hoje à noite está bonita."},
+      "ime": {"guidedKeys": ["t", "s", "u", "k", "i"], "candidatePool": ["月", "日", "肉"], "homophones": [], "distractorKana": ["つぎ"]},
+      "hints": {"radical": "forma de lua crescente", "note": "Também usado para contar meses."}
+    },
+    {
+      "id": "w_hito_001", "lesson": 2, "jlpt": "N5", "pos": "noun", "scriptType": "kanji_kana",
+      "forms": {"kanji": "人", "hiragana": "ひと", "katakana": null, "romaji": ["hito"], "preferredDisplay": "人"},
+      "meanings": {"pt": "pessoa", "en": "person"},
+      "context": {"sentence": "あの ___ は 先生です。", "gapSentence": "あの ___ は 先生です。", "targetSlot": "word", "note": "Aquela pessoa é professor(a)."},
+      "ime": {"guidedKeys": ["h", "i", "t", "o"], "candidatePool": ["人", "入", "八"], "homophones": [], "distractorKana": ["ひと゜"]},
+      "hints": {"radical": "duas pernas a andar", "note": "Um dos kanjis mais usados em compostos."}
+    },
+    {
+      "id": "w_kuchi_001", "lesson": 2, "jlpt": "N5", "pos": "noun", "scriptType": "kanji_kana",
+      "forms": {"kanji": "口", "hiragana": "くち", "katakana": null, "romaji": ["kuchi"], "preferredDisplay": "口"},
+      "meanings": {"pt": "boca", "en": "mouth"},
+      "context": {"sentence": "___ を あけて ください。", "gapSentence": "___ を あけて ください。", "targetSlot": "word", "note": "Abra a boca, por favor."},
+      "ime": {"guidedKeys": ["k", "u", "c", "h", "i"], "candidatePool": ["口", "回", "日"], "homophones": [], "distractorKana": ["くつ"]},
+      "hints": {"radical": "quadrado simples", "note": "Pictograma de uma boca aberta."}
+    },
+    {
+      "id": "w_me_001", "lesson": 2, "jlpt": "N5", "pos": "noun", "scriptType": "kanji_kana",
+      "forms": {"kanji": "目", "hiragana": "め", "katakana": null, "romaji": ["me"], "preferredDisplay": "目"},
+      "meanings": {"pt": "olho", "en": "eye"},
+      "context": {"sentence": "___ が いたい。", "gapSentence": "___ が いたい。", "targetSlot": "word", "note": "O olho dói."},
+      "ime": {"guidedKeys": ["m", "e"], "candidatePool": ["目", "日", "自"], "homophones": [], "distractorKana": ["ね"]},
+      "hints": {"radical": "olho desenhado na vertical", "note": "Também usado em 目的 (objetivo)."}
+    },
+    {
+      "id": "w_neko_001", "lesson": 3, "jlpt": "N5", "pos": "noun", "scriptType": "kanji_kana",
+      "forms": {"kanji": "猫", "hiragana": "ねこ", "katakana": null, "romaji": ["neko"], "preferredDisplay": "猫"},
+      "meanings": {"pt": "gato", "en": "cat"},
+      "context": {"sentence": "___ が ねている。", "gapSentence": "___ が ねている。", "targetSlot": "word", "note": "O gato está a dormir."},
+      "ime": {"guidedKeys": ["n", "e", "k", "o"], "candidatePool": ["猫", "犬", "馬"], "homophones": [], "distractorKana": ["ねっこ"]},
+      "hints": {"radical": "犭(animal) + 苗", "note": "O radical à esquerda indica mamífero."}
+    },
+    {
+      "id": "w_sakana_001", "lesson": 3, "jlpt": "N5", "pos": "noun", "scriptType": "kanji_kana",
+      "forms": {"kanji": "魚", "hiragana": "さかな", "katakana": null, "romaji": ["sakana"], "preferredDisplay": "魚"},
+      "meanings": {"pt": "peixe", "en": "fish"},
+      "context": {"sentence": "この ___ は おいしい。", "gapSentence": "この ___ は おいしい。", "targetSlot": "word", "note": "Este peixe está saboroso."},
+      "ime": {"guidedKeys": ["s", "a", "k", "a", "n", "a"], "candidatePool": ["魚", "鳥", "馬"], "homophones": [], "distractorKana": ["さがな"]},
+      "hints": {"radical": "pictograma de um peixe", "note": "A base 灬 representa a cauda/barbatana."}
+    },
+    {
+      "id": "w_tori_001", "lesson": 3, "jlpt": "N5", "pos": "noun", "scriptType": "kanji_kana",
+      "forms": {"kanji": "鳥", "hiragana": "とり", "katakana": null, "romaji": ["tori"], "preferredDisplay": "鳥"},
+      "meanings": {"pt": "pássaro", "en": "bird"},
+      "context": {"sentence": "きれいな ___ が とんでいる。", "gapSentence": "きれいな ___ が とんでいる。", "targetSlot": "word", "note": "Um pássaro bonito está a voar."},
+      "ime": {"guidedKeys": ["t", "o", "r", "i"], "candidatePool": ["鳥", "鳴", "島"], "homophones": [], "distractorKana": ["どり"]},
+      "hints": {"radical": "pictograma de um pássaro", "note": "Parece-se com 島 (ilha), cuidado para não confundir."}
+    },
+    {
+      "id": "w_arigatou_001", "lesson": 4, "jlpt": "N5", "pos": "expr", "scriptType": "hiragana_only",
+      "forms": {"kanji": null, "hiragana": "ありがとう", "katakana": null, "romaji": ["arigatou"], "preferredDisplay": "ありがとう"},
+      "meanings": {"pt": "obrigado(a)", "en": "thank you"},
+      "context": {"sentence": "___ ございます。", "gapSentence": "___ ございます。", "targetSlot": "word", "note": "Forma de agradecimento."},
+      "ime": {"guidedKeys": ["a", "r", "i", "g", "a", "t", "o", "u"], "candidatePool": ["ありがとう", "さようなら", "おはよう"], "homophones": [], "distractorKana": ["ありがどう"]},
+      "hints": {"radical": null, "note": "Saudação quase sempre em hiragana, nunca em kanji no dia a dia."}
+    },
+    {
+      "id": "w_sayounara_001", "lesson": 4, "jlpt": "N5", "pos": "expr", "scriptType": "hiragana_only",
+      "forms": {"kanji": null, "hiragana": "さようなら", "katakana": null, "romaji": ["sayounara"], "preferredDisplay": "さようなら"},
+      "meanings": {"pt": "adeus", "en": "goodbye"},
+      "context": {"sentence": "___ 、 また あした。", "gapSentence": "___ 、 また あした。", "targetSlot": "word", "note": "Despedida formal."},
+      "ime": {"guidedKeys": ["s", "a", "y", "o", "u", "n", "a", "r", "a"], "candidatePool": ["さようなら", "ありがとう", "こんにちは"], "homophones": [], "distractorKana": ["さよおなら"]},
+      "hints": {"radical": null, "note": "Usa-se menos no dia a dia do que じゃあね."}
+    },
+    {
+      "id": "w_ohayou_001", "lesson": 4, "jlpt": "N5", "pos": "expr", "scriptType": "hiragana_only",
+      "forms": {"kanji": null, "hiragana": "おはよう", "katakana": null, "romaji": ["ohayou"], "preferredDisplay": "おはよう"},
+      "meanings": {"pt": "bom dia", "en": "good morning"},
+      "context": {"sentence": "___ ございます！", "gapSentence": "___ ございます！", "targetSlot": "word", "note": "Saudação matinal."},
+      "ime": {"guidedKeys": ["o", "h", "a", "y", "o", "u"], "candidatePool": ["おはよう", "こんにちは", "こんばんは"], "homophones": [], "distractorKana": ["おはよお"]},
+      "hints": {"radical": null, "note": "Entre amigos diz-se só おはよう, sem ございます."}
+    },
+    {
+      "id": "w_konnichiwa_001", "lesson": 4, "jlpt": "N5", "pos": "expr", "scriptType": "hiragana_only",
+      "forms": {"kanji": null, "hiragana": "こんにちは", "katakana": null, "romaji": ["konnichiwa"], "preferredDisplay": "こんにちは"},
+      "meanings": {"pt": "boa tarde / olá", "en": "hello / good afternoon"},
+      "context": {"sentence": "___ 、 げんきですか。", "gapSentence": "___ 、 げんきですか。", "targetSlot": "word", "note": "Saudação geral do dia."},
+      "ime": {"guidedKeys": ["k", "o", "n", "n", "i", "c", "h", "i", "w", "a"], "candidatePool": ["こんにちは", "こんばんは", "おはよう"], "homophones": [], "distractorKana": ["こんにちわ"]},
+      "hints": {"radical": null, "note": "Escreve-se com は mas lê-se 'wa'."}
+    },
+    {
+      "id": "w_ookii_001", "lesson": 5, "jlpt": "N5", "pos": "adj", "scriptType": "hiragana_only",
+      "forms": {"kanji": null, "hiragana": "おおきい", "katakana": null, "romaji": ["ookii"], "preferredDisplay": "おおきい"},
+      "meanings": {"pt": "grande", "en": "big"},
+      "context": {"sentence": "この いえは とても ___ です。", "gapSentence": "この いえは とても ___ です。", "targetSlot": "word", "note": "Esta casa é muito grande."},
+      "ime": {"guidedKeys": ["o", "o", "k", "i", "i"], "candidatePool": ["おおきい", "ちいさい", "たかい"], "homophones": [], "distractorKana": ["おおきく"]},
+      "hints": {"radical": null, "note": "Também existe o kanji 大きい, mas é comum ver tudo em hiragana no início."}
+    },
+    {
+      "id": "w_chiisai_001", "lesson": 5, "jlpt": "N5", "pos": "adj", "scriptType": "hiragana_only",
+      "forms": {"kanji": null, "hiragana": "ちいさい", "katakana": null, "romaji": ["chiisai"], "preferredDisplay": "ちいさい"},
+      "meanings": {"pt": "pequeno", "en": "small"},
+      "context": {"sentence": "この ねこは ___ です。", "gapSentence": "この ねこは ___ です。", "targetSlot": "word", "note": "Este gato é pequeno."},
+      "ime": {"guidedKeys": ["c", "h", "i", "i", "s", "a", "i"], "candidatePool": ["ちいさい", "おおきい", "やすい"], "homophones": [], "distractorKana": ["ちさい"]},
+      "hints": {"radical": null, "note": "Oposto de おおきい."}
+    },
+    {
+      "id": "w_oishii_001", "lesson": 5, "jlpt": "N5", "pos": "adj", "scriptType": "hiragana_only",
+      "forms": {"kanji": null, "hiragana": "おいしい", "katakana": null, "romaji": ["oishii"], "preferredDisplay": "おいしい"},
+      "meanings": {"pt": "saboroso", "en": "delicious"},
+      "context": {"sentence": "この すしは ___ です。", "gapSentence": "この すしは ___ です。", "targetSlot": "word", "note": "Este sushi está saboroso."},
+      "ime": {"guidedKeys": ["o", "i", "s", "h", "i", "i"], "candidatePool": ["おいしい", "まずい", "あまい"], "homophones": [], "distractorKana": ["おしい"]},
+      "hints": {"radical": null, "note": "Uma das primeiras palavras que todo o aprendiz usa num restaurante."}
+    },
+    {
+      "id": "w_tanoshii_001", "lesson": 5, "jlpt": "N5", "pos": "adj", "scriptType": "hiragana_only",
+      "forms": {"kanji": null, "hiragana": "たのしい", "katakana": null, "romaji": ["tanoshii"], "preferredDisplay": "たのしい"},
+      "meanings": {"pt": "divertido", "en": "fun"},
+      "context": {"sentence": "きょうは とても ___ です。", "gapSentence": "きょうは とても ___ です。", "targetSlot": "word", "note": "Hoje está a ser muito divertido."},
+      "ime": {"guidedKeys": ["t", "a", "n", "o", "s", "h", "i", "i"], "candidatePool": ["たのしい", "さびしい", "うれしい"], "homophones": [], "distractorKana": ["たのし"]},
+      "hints": {"radical": null, "note": "Vem do kanji 楽しい, mas aparece muito em hiragana puro."}
+    },
+    {
+      "id": "w_taberu_001", "lesson": 6, "jlpt": "N5", "pos": "verb", "scriptType": "kanji_kana",
+      "forms": {"kanji": "食べる", "hiragana": "たべる", "katakana": null, "romaji": ["taberu"], "preferredDisplay": "食べる"},
+      "meanings": {"pt": "comer", "en": "to eat"},
+      "context": {"sentence": "すしを ___ 。", "gapSentence": "すしを た___る。", "targetSlot": "okurigana", "note": "Completa a terminação do verbo 'comer'."},
+      "ime": {"guidedKeys": ["t", "a", "b", "e", "r", "u"], "candidatePool": ["食べる", "飲む", "見る"], "homophones": [], "distractorKana": ["たへる"]},
+      "hints": {"radical": "食 = comida", "note": "A raiz 食 fica fixa; べる é a parte que conjuga."}
+    },
+    {
+      "id": "w_nomu_001", "lesson": 6, "jlpt": "N5", "pos": "verb", "scriptType": "kanji_kana",
+      "forms": {"kanji": "飲む", "hiragana": "のむ", "katakana": null, "romaji": ["nomu"], "preferredDisplay": "飲む"},
+      "meanings": {"pt": "beber", "en": "to drink"},
+      "context": {"sentence": "みずを ___ 。", "gapSentence": "みずを の___。", "targetSlot": "okurigana", "note": "Completa a terminação do verbo 'beber'."},
+      "ime": {"guidedKeys": ["n", "o", "m", "u"], "candidatePool": ["飲む", "食べる", "買う"], "homophones": [], "distractorKana": ["のぶ"]},
+      "hints": {"radical": "食 (comida) + 欠", "note": "Partilha o radical de comida com 食べる."}
+    },
+    {
+      "id": "w_miru_001", "lesson": 6, "jlpt": "N5", "pos": "verb", "scriptType": "kanji_kana",
+      "forms": {"kanji": "見る", "hiragana": "みる", "katakana": null, "romaji": ["miru"], "preferredDisplay": "見る"},
+      "meanings": {"pt": "ver", "en": "to see / to watch"},
+      "context": {"sentence": "テレビを ___ 。", "gapSentence": "テレビを み___。", "targetSlot": "okurigana", "note": "Completa a terminação do verbo 'ver'."},
+      "ime": {"guidedKeys": ["m", "i", "r", "u"], "candidatePool": ["見る", "聞く", "読む"], "homophones": [], "distractorKana": ["みろ"]},
+      "hints": {"radical": "目 (olho) em cima de pernas", "note": "O radical 目 denuncia o significado 'ver'."}
+    },
+    {
+      "id": "w_kiku_001", "lesson": 6, "jlpt": "N5", "pos": "verb", "scriptType": "kanji_kana",
+      "forms": {"kanji": "聞く", "hiragana": "きく", "katakana": null, "romaji": ["kiku"], "preferredDisplay": "聞く"},
+      "meanings": {"pt": "ouvir / perguntar", "en": "to listen / to ask"},
+      "context": {"sentence": "おんがくを ___ 。", "gapSentence": "おんがくを き___。", "targetSlot": "okurigana", "note": "Completa a terminação do verbo 'ouvir'."},
+      "ime": {"guidedKeys": ["k", "i", "k", "u"], "candidatePool": ["聞く", "見る", "話す"], "homophones": [], "distractorKana": ["きうく"]},
+      "hints": {"radical": "耳 (orelha) dentro de 門 (portão)", "note": "Imagina uma orelha à escuta atrás da porta."}
+    },
+    {
+      "id": "w_kouhii_001", "lesson": 7, "jlpt": "N5", "pos": "noun", "scriptType": "katakana_only",
+      "forms": {"kanji": null, "hiragana": "こーひー", "katakana": "コーヒー", "romaji": ["ko-hi-", "kouhii"], "preferredDisplay": "コーヒー"},
+      "meanings": {"pt": "café", "en": "coffee"},
+      "context": {"sentence": "___ を ひとつ ください。", "gapSentence": "___ を ひとつ ください。", "targetSlot": "word", "note": "Peça um café."},
+      "ime": {"guidedKeys": ["k", "o", "-", "h", "i", "-"], "candidatePool": ["コーヒー", "こうちゃ", "ジュース"], "homophones": [], "distractorKana": ["コヒー"]},
+      "hints": {"radical": null, "note": "ー marca a vogal longa; usa '-' no teclado para a gerar."}
+    },
+    {
+      "id": "w_pan_001", "lesson": 7, "jlpt": "N5", "pos": "noun", "scriptType": "katakana_only",
+      "forms": {"kanji": null, "hiragana": "ぱん", "katakana": "パン", "romaji": ["pan"], "preferredDisplay": "パン"},
+      "meanings": {"pt": "pão", "en": "bread"},
+      "context": {"sentence": "あさごはんに ___ を たべる。", "gapSentence": "あさごはんに ___ を たべる。", "targetSlot": "word", "note": "Comer pão ao pequeno-almoço."},
+      "ime": {"guidedKeys": ["p", "a", "n"], "candidatePool": ["パン", "ごはん", "めん"], "homophones": [], "distractorKana": ["バン"]},
+      "hints": {"radical": null, "note": "Vem do português/francês 'pão/pain'."}
+    },
+    {
+      "id": "w_hoteru_001", "lesson": 7, "jlpt": "N5", "pos": "noun", "scriptType": "katakana_only",
+      "forms": {"kanji": null, "hiragana": "ほてる", "katakana": "ホテル", "romaji": ["hoteru"], "preferredDisplay": "ホテル"},
+      "meanings": {"pt": "hotel", "en": "hotel"},
+      "context": {"sentence": "この ___ は やすい。", "gapSentence": "この ___ は やすい。", "targetSlot": "word", "note": "Este hotel é barato."},
+      "ime": {"guidedKeys": ["h", "o", "t", "e", "r", "u"], "candidatePool": ["ホテル", "レストラン", "えき"], "homophones": [], "distractorKana": ["ホテロ"]},
+      "hints": {"radical": null, "note": "Empréstimo direto do inglês 'hotel'."}
+    },
+    {
+      "id": "w_takushii_001", "lesson": 7, "jlpt": "N5", "pos": "noun", "scriptType": "katakana_only",
+      "forms": {"kanji": null, "hiragana": "たくしー", "katakana": "タクシー", "romaji": ["takushi-", "takushii"], "preferredDisplay": "タクシー"},
+      "meanings": {"pt": "táxi", "en": "taxi"},
+      "context": {"sentence": "___ で くうこうへ いく。", "gapSentence": "___ で くうこうへ いく。", "targetSlot": "word", "note": "Ir de táxi para o aeroporto."},
+      "ime": {"guidedKeys": ["t", "a", "k", "u", "s", "h", "i", "-"], "candidatePool": ["タクシー", "バス", "でんしゃ"], "homophones": [], "distractorKana": ["タクシ"]},
+      "hints": {"radical": null, "note": "O ー final marca o som longo de 'shii'."}
+    },
+    {
+      "id": "w_resutoran_001", "lesson": 8, "jlpt": "N5", "pos": "noun", "scriptType": "katakana_only",
+      "forms": {"kanji": null, "hiragana": "れすとらん", "katakana": "レストラン", "romaji": ["resutoran"], "preferredDisplay": "レストラン"},
+      "meanings": {"pt": "restaurante", "en": "restaurant"},
+      "context": {"sentence": "きのう ___ へ いった。", "gapSentence": "きのう ___ へ いった。", "targetSlot": "word", "note": "Ontem fui a um restaurante."},
+      "ime": {"guidedKeys": ["r", "e", "s", "u", "t", "o", "r", "a", "n"], "candidatePool": ["レストラン", "コンビニ", "ホテル"], "homophones": [], "distractorKana": ["レストラム"]},
+      "hints": {"radical": null, "note": "Palavra longa, treina o ritmo de digitação."}
+    },
+    {
+      "id": "w_konbini_001", "lesson": 8, "jlpt": "N5", "pos": "noun", "scriptType": "katakana_only",
+      "forms": {"kanji": null, "hiragana": "こんびに", "katakana": "コンビニ", "romaji": ["konbini"], "preferredDisplay": "コンビニ"},
+      "meanings": {"pt": "loja de conveniência", "en": "convenience store"},
+      "context": {"sentence": "___ で みずを かう。", "gapSentence": "___ で みずを かう。", "targetSlot": "word", "note": "Comprar água na loja de conveniência."},
+      "ime": {"guidedKeys": ["k", "o", "n", "b", "i", "n", "i"], "candidatePool": ["コンビニ", "レストラン", "スーパー"], "homophones": [], "distractorKana": ["コンビニー"]},
+      "hints": {"radical": null, "note": "Abreviatura de 'convenience store'."}
+    },
+    {
+      "id": "w_terebi_001", "lesson": 8, "jlpt": "N5", "pos": "noun", "scriptType": "katakana_only",
+      "forms": {"kanji": null, "hiragana": "てれび", "katakana": "テレビ", "romaji": ["terebi"], "preferredDisplay": "テレビ"},
+      "meanings": {"pt": "televisão", "en": "television"},
+      "context": {"sentence": "よるに ___ を みる。", "gapSentence": "よるに ___ を みる。", "targetSlot": "word", "note": "Ver televisão à noite."},
+      "ime": {"guidedKeys": ["t", "e", "r", "e", "b", "i"], "candidatePool": ["テレビ", "ラジオ", "カメラ"], "homophones": [], "distractorKana": ["テレビー"]},
+      "hints": {"radical": null, "note": "Abreviatura de 'television'."}
+    },
+    {
+      "id": "w_kamera_001", "lesson": 8, "jlpt": "N5", "pos": "noun", "scriptType": "katakana_only",
+      "forms": {"kanji": null, "hiragana": "かめら", "katakana": "カメラ", "romaji": ["kamera"], "preferredDisplay": "カメラ"},
+      "meanings": {"pt": "câmara", "en": "camera"},
+      "context": {"sentence": "あたらしい ___ を かった。", "gapSentence": "あたらしい ___ を かった。", "targetSlot": "word", "note": "Comprei uma câmara nova."},
+      "ime": {"guidedKeys": ["k", "a", "m", "e", "r", "a"], "candidatePool": ["カメラ", "テレビ", "でんわ"], "homophones": [], "distractorKana": ["カメロ"]},
+      "hints": {"radical": null, "note": "Empréstimo direto do inglês 'camera'."}
+    },
+    {
+      "id": "w_hashi_hashi_001", "lesson": 9, "jlpt": "N5", "pos": "noun", "scriptType": "kanji_kana",
+      "forms": {"kanji": "橋", "hiragana": "はし", "katakana": null, "romaji": ["hashi"], "preferredDisplay": "橋"},
+      "meanings": {"pt": "ponte", "en": "bridge"},
+      "context": {"sentence": "あの ___ を わたる。", "gapSentence": "あの ___ を わたる。", "targetSlot": "word", "note": "Atravessar aquela ponte."},
+      "ime": {"guidedKeys": ["h", "a", "s", "h", "i"], "candidatePool": ["橋", "箸", "端"], "homophones": ["箸", "端"], "distractorKana": ["はじ"]},
+      "hints": {"radical": "木 (madeira) + 喬 (alto)", "note": "Homófono clássico: 橋(ponte) vs 箸(pauzinhos) vs 端(ponta)."}
+    },
+    {
+      "id": "w_hashi_chopsticks_001", "lesson": 9, "jlpt": "N5", "pos": "noun", "scriptType": "kanji_kana",
+      "forms": {"kanji": "箸", "hiragana": "はし", "katakana": null, "romaji": ["hashi"], "preferredDisplay": "箸"},
+      "meanings": {"pt": "pauzinhos", "en": "chopsticks"},
+      "context": {"sentence": "___ で たべる。", "gapSentence": "___ で たべる。", "targetSlot": "word", "note": "Comer com pauzinhos."},
+      "ime": {"guidedKeys": ["h", "a", "s", "h", "i"], "candidatePool": ["箸", "橋", "端"], "homophones": ["橋", "端"], "distractorKana": ["はじ"]},
+      "hints": {"radical": "竹 (bambu) em cima", "note": "O radical bambu 竹 ajuda a distinguir de 橋 (ponte)."}
+    },
+    {
+      "id": "w_kami_paper_001", "lesson": 9, "jlpt": "N5", "pos": "noun", "scriptType": "kanji_kana",
+      "forms": {"kanji": "紙", "hiragana": "かみ", "katakana": null, "romaji": ["kami"], "preferredDisplay": "紙"},
+      "meanings": {"pt": "papel", "en": "paper"},
+      "context": {"sentence": "この ___ に かいて ください。", "gapSentence": "この ___ に かいて ください。", "targetSlot": "word", "note": "Escreva neste papel, por favor."},
+      "ime": {"guidedKeys": ["k", "a", "m", "i"], "candidatePool": ["紙", "神", "髪"], "homophones": ["神", "髪"], "distractorKana": ["かま"]},
+      "hints": {"radical": "糸 (fio/tecido)", "note": "Três kanjis com a mesma leitura: papel, deus, cabelo."}
+    },
+    {
+      "id": "w_kami_god_001", "lesson": 9, "jlpt": "N5", "pos": "noun", "scriptType": "kanji_kana",
+      "forms": {"kanji": "神", "hiragana": "かみ", "katakana": null, "romaji": ["kami"], "preferredDisplay": "神"},
+      "meanings": {"pt": "deus", "en": "god"},
+      "context": {"sentence": "じんじゃの ___ さま。", "gapSentence": "じんじゃの ___ さま。", "targetSlot": "word", "note": "O deus do santuário."},
+      "ime": {"guidedKeys": ["k", "a", "m", "i"], "candidatePool": ["神", "紙", "髪"], "homophones": ["紙", "髪"], "distractorKana": ["かま"]},
+      "hints": {"radical": "示 (altar/oferenda)", "note": "O radical 示 aponta para religião/ritual."}
+    },
+    {
+      "id": "w_kawa_river_001", "lesson": 9, "jlpt": "N5", "pos": "noun", "scriptType": "kanji_kana",
+      "forms": {"kanji": "川", "hiragana": "かわ", "katakana": null, "romaji": ["kawa"], "preferredDisplay": "川"},
+      "meanings": {"pt": "rio", "en": "river"},
+      "context": {"sentence": "この ___ は ながい。", "gapSentence": "この ___ は ながい。", "targetSlot": "word", "note": "Este rio é comprido."},
+      "ime": {"guidedKeys": ["k", "a", "w", "a"], "candidatePool": ["川", "皮", "革"], "homophones": ["皮", "革"], "distractorKana": ["がわ"]},
+      "hints": {"radical": "três linhas de água a fluir", "note": "Homófono com 皮 (pele) e 革 (couro)."}
+    },
+    {
+      "id": "w_ame_rain_001", "lesson": 9, "jlpt": "N5", "pos": "noun", "scriptType": "kanji_kana",
+      "forms": {"kanji": "雨", "hiragana": "あめ", "katakana": null, "romaji": ["ame"], "preferredDisplay": "雨"},
+      "meanings": {"pt": "chuva", "en": "rain"},
+      "context": {"sentence": "きょうは ___ です。", "gapSentence": "きょうは ___ です。", "targetSlot": "word", "note": "Hoje está a chover."},
+      "ime": {"guidedKeys": ["a", "m", "e"], "candidatePool": ["雨", "飴", "天"], "homophones": ["飴"], "distractorKana": ["あま"]},
+      "hints": {"radical": "gotas de chuva sob uma nuvem", "note": "Homófono com 飴 (rebuçado)."}
+    },
+    {
+      "id": "w_ame_candy_001", "lesson": 9, "jlpt": "N5", "pos": "noun", "scriptType": "kanji_kana",
+      "forms": {"kanji": "飴", "hiragana": "あめ", "katakana": null, "romaji": ["ame"], "preferredDisplay": "飴"},
+      "meanings": {"pt": "rebuçado", "en": "candy"},
+      "context": {"sentence": "こどもが ___ を たべる。", "gapSentence": "こどもが ___ を たべる。", "targetSlot": "word", "note": "A criança come um rebuçado."},
+      "ime": {"guidedKeys": ["a", "m", "e"], "candidatePool": ["飴", "雨", "米"], "homophones": ["雨"], "distractorKana": ["あま"]},
+      "hints": {"radical": "食 (comida) à esquerda", "note": "O radical comida distingue de 雨 (chuva)."}
+    },
+    {
+      "id": "w_gakkou_001", "lesson": 10, "jlpt": "N5", "pos": "noun", "scriptType": "kanji_kana",
+      "forms": {"kanji": "学校", "hiragana": "がっこう", "katakana": null, "romaji": ["gakkou"], "preferredDisplay": "学校"},
+      "meanings": {"pt": "escola", "en": "school"},
+      "context": {"sentence": "まいにち ___ へ いく。", "gapSentence": "まいにち ___ へ いく。", "targetSlot": "word", "note": "Vou à escola todos os dias."},
+      "ime": {"guidedKeys": ["g", "a", "k", "k", "o", "u"], "candidatePool": ["学校", "会社", "病院"], "homophones": [], "distractorKana": ["がこう"]},
+      "hints": {"radical": "学 (aprender) + 校 (edifício)", "note": "Treina o sokuon っ de 'gakkou'."}
+    },
+    {
+      "id": "w_sensei_001", "lesson": 10, "jlpt": "N5", "pos": "noun", "scriptType": "kanji_kana",
+      "forms": {"kanji": "先生", "hiragana": "せんせい", "katakana": null, "romaji": ["sensei"], "preferredDisplay": "先生"},
+      "meanings": {"pt": "professor(a)", "en": "teacher"},
+      "context": {"sentence": "あの かたは ___ です。", "gapSentence": "あの かたは ___ です。", "targetSlot": "word", "note": "Aquela pessoa é professor(a)."},
+      "ime": {"guidedKeys": ["s", "e", "n", "s", "e", "i"], "candidatePool": ["先生", "学生", "医者"], "homophones": [], "distractorKana": ["せんせ"]},
+      "hints": {"radical": "先 (antes) + 生 (nascer/vida)", "note": "Treina o ん antes de consoante."}
+    },
+    {
+      "id": "w_tomodachi_001", "lesson": 10, "jlpt": "N5", "pos": "noun", "scriptType": "kanji_kana",
+      "forms": {"kanji": "友達", "hiragana": "ともだち", "katakana": null, "romaji": ["tomodachi"], "preferredDisplay": "友達"},
+      "meanings": {"pt": "amigo(a)", "en": "friend"},
+      "context": {"sentence": "かれは わたしの ___ です。", "gapSentence": "かれは わたしの ___ です。", "targetSlot": "word", "note": "Ele é meu amigo."},
+      "ime": {"guidedKeys": ["t", "o", "m", "o", "d", "a", "c", "h", "i"], "candidatePool": ["友達", "家族", "先生"], "homophones": [], "distractorKana": ["ともたち"]},
+      "hints": {"radical": "友 (amizade) + 達 (plural/chegar)", "note": "Revisão final combina kanji, hiragana e katakana."}
+    },
+    {
+      "id": "w_densha_001", "lesson": 10, "jlpt": "N5", "pos": "noun", "scriptType": "kanji_kana",
+      "forms": {"kanji": "電車", "hiragana": "でんしゃ", "katakana": null, "romaji": ["densha"], "preferredDisplay": "電車"},
+      "meanings": {"pt": "comboio elétrico", "en": "train"},
+      "context": {"sentence": "___ で がっこうへ いく。", "gapSentence": "___ で がっこうへ いく。", "targetSlot": "word", "note": "Ir de comboio para a escola."},
+      "ime": {"guidedKeys": ["d", "e", "n", "s", "h", "a"], "candidatePool": ["電車", "自転車", "タクシー"], "homophones": [], "distractorKana": ["でんしゃあ"]},
+      "hints": {"radical": "電 (eletricidade) + 車 (veículo)", "note": "Yōon final combinando tudo o que aprendeste."}
+    }
+  ]
+}

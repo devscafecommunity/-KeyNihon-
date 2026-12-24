@@ -1,0 +1,35 @@
+name: iOS build (unsigned CI artifact)
+
+on:
+  push:
+    branches: [develop, staging, main]
+  pull_request:
+    branches: [develop, staging, main]
+  workflow_dispatch: {}
+
+jobs:
+  ios-build:
+    runs-on: macos-14
+    steps:
+      - uses: actions/checkout@v4
+      - uses: subosito/flutter-action@v2
+        with:
+          flutter-version: '3.27.1'
+          channel: stable
+      - run: flutter pub get
+      - run: flutter build ios --release --no-codesign
+      # No Apple Developer account is wired into this repo yet, so we cannot
+      # produce a signed .ipa here. We package the unsigned .app into the
+      # standard Payload/ layout instead, which is enough to validate the
+      # build on every PR and can be re-signed later (fastlane match / a
+      # real provisioning profile) once Apple credentials exist.
+      - name: Package unsigned IPA
+        run: |
+          mkdir -p build/ios/ipa/Payload
+          cp -r build/ios/iphoneos/Runner.app build/ios/ipa/Payload/
+          cd build/ios/ipa
+          zip -r KeyNihon-unsigned.ipa Payload
+      - uses: actions/upload-artifact@v4
+        with:
+          name: keynihon-ios-unsigned-ipa
+          path: build/ios/ipa/KeyNihon-unsigned.ipa
