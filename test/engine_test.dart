@@ -270,13 +270,33 @@ void main() {
       expect(levelForLesson(25), LessonLevel.pureRecall);
       expect(levelForLesson(26), LessonLevel.pureRecall);
     });
+
+    test('second N3 band (27-34) restarts again', () {
+      expect(levelForLesson(27), LessonLevel.guided);
+      expect(levelForLesson(28), LessonLevel.guided);
+      expect(levelForLesson(29), LessonLevel.scaffolded);
+      expect(levelForLesson(30), LessonLevel.scaffolded);
+      expect(levelForLesson(31), LessonLevel.hinted);
+      expect(levelForLesson(32), LessonLevel.hinted);
+      expect(levelForLesson(33), LessonLevel.pureRecall);
+      expect(levelForLesson(34), LessonLevel.pureRecall);
+    });
+
+    test('N2 band (35-40) restarts again', () {
+      expect(levelForLesson(35), LessonLevel.guided);
+      expect(levelForLesson(36), LessonLevel.guided);
+      expect(levelForLesson(37), LessonLevel.scaffolded);
+      expect(levelForLesson(38), LessonLevel.scaffolded);
+      expect(levelForLesson(39), LessonLevel.hinted);
+      expect(levelForLesson(40), LessonLevel.hinted);
+    });
   });
 
   group('word bank integrity', () {
-    test('every lesson 1-26 has at least one word', () async {
+    test('every lesson 1-40 has at least one word', () async {
       // Loaded indirectly via WordBankRepository in widget_test; here we just
       // assert the ladder covers the full range the content was authored for.
-      for (var lesson = 1; lesson <= 26; lesson++) {
+      for (var lesson = 1; lesson <= 40; lesson++) {
         expect(levelForLesson(lesson), isNotNull);
       }
     });
