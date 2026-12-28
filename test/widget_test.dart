@@ -7,8 +7,12 @@ void main() {
   testWidgets('App boots and shows the KeyNihon home screen', (tester) async {
     SharedPreferences.setMockInitialValues({});
     await tester.pumpWidget(const KeyNihonApp());
-    await tester.pump();
-    await tester.pump(const Duration(seconds: 1));
+    await tester.runAsync(() async {
+      await Future.delayed(const Duration(milliseconds: 50));
+    });
+    for (var i = 0; i < 10; i++) {
+      await tester.pump(const Duration(milliseconds: 100));
+    }
     expect(find.text('KeyNihon'), findsOneWidget);
   });
 }

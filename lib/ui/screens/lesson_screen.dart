@@ -2,23 +2,13 @@ import 'package:flutter/material.dart';
 import 'package:provider/provider.dart';
 
 import '../../engine/answer_validator.dart';
+import '../../engine/lesson_level.dart';
 import '../../engine/romaji_kana_engine.dart';
 import '../../engine/srs_scheduler.dart';
 import '../../models/word_entry.dart';
 import '../../state/app_state.dart';
 import '../widgets/candidate_bar.dart';
 import '../widgets/keynihon_keyboard.dart';
-
-/// Lesson level, driving the andaime (scaffolding) described in the design
-/// doc: Level 1 (guided) -> Level 4 (pure recall / SRS-like).
-enum LessonLevel { guided, scaffolded, hinted, pureRecall }
-
-LessonLevel levelForLesson(int lesson) {
-  if (lesson <= 2) return LessonLevel.guided;
-  if (lesson <= 5) return LessonLevel.scaffolded;
-  if (lesson <= 8) return LessonLevel.hinted;
-  return LessonLevel.pureRecall;
-}
 
 class LessonScreen extends StatefulWidget {
   final int lesson;

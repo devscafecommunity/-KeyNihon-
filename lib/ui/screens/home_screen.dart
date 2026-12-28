@@ -1,6 +1,7 @@
 import 'package:flutter/material.dart';
 import 'package:provider/provider.dart';
 
+import '../../engine/lesson_level.dart';
 import '../../state/app_state.dart';
 
 class HomeScreen extends StatelessWidget {
@@ -49,6 +50,8 @@ class HomeScreen extends StatelessWidget {
                     final lesson = i + 1;
                     final unlocked = lesson <= appState.unlockedLesson;
                     final completed = appState.completedLessons.contains(lesson);
+                    final lessonWords = appState.wordsForLesson(lesson);
+                    final jlpt = lessonWords.isNotEmpty ? lessonWords.first.jlpt : '';
                     return Card(
                       child: ListTile(
                         leading: CircleAvatar(
@@ -66,8 +69,8 @@ class HomeScreen extends StatelessWidget {
                             color: Colors.white,
                           ),
                         ),
-                        title: Text('Lição $lesson'),
-                        subtitle: Text(_subtitleFor(lesson)),
+                        title: Text('Lição $lesson${jlpt.isNotEmpty ? ' · $jlpt' : ''}'),
+                        subtitle: Text(levelLabelPt(levelForLesson(lesson))),
                         onTap: unlocked
                             ? () => Navigator.of(context)
                                 .pushNamed('/lesson', arguments: lesson)
@@ -82,13 +85,6 @@ class HomeScreen extends StatelessWidget {
         );
       },
     );
-  }
-
-  String _subtitleFor(int lesson) {
-    if (lesson <= 2) return 'Descoberta guiada · romaji com dicas';
-    if (lesson <= 5) return 'Scaffolding · hiragana';
-    if (lesson <= 8) return 'Produção com pista · katakana';
-    return 'Memória pura · revisão livre';
   }
 
   void _confirmReset(BuildContext context, AppState appState) {
