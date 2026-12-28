@@ -23,6 +23,20 @@ teu próprio teclado, não escolhendo entre opções de múltipla escolha.
   pura), ecrã de revisão espaçada (SRS) e persistência local
   (`shared_preferences`).
 
+## Mockups
+
+| Home (lições + SRS) | Lição guiada (romaji → みず) |
+|---|---|
+| ![Home](docs/mockups/home.png) | ![Lição guiada](docs/mockups/lesson_guided.png) |
+
+| Lição katakana (grelha gojūon) | Lição concluída |
+|---|---|
+| ![Lição katakana](docs/mockups/lesson_katakana.png) | ![Lição concluída](docs/mockups/lesson_complete.png) |
+
+> Mockups estáticos (HTML/CSS) em `docs/mockups/mockups.html`, feitos com base
+> fiel no estado atual da UI (`lib/ui/screens`, `lib/ui/widgets`) — não são
+> screenshots do app a correr, mas refletem a estrutura e conteúdo reais.
+
 ## Estrutura
 
 ```
