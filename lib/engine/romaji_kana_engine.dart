@@ -151,7 +151,7 @@ EngineState stepRomajiEngine(EngineState state, String rawKey) {
     // (e.g. "ka", "shi", "n'"), not an individual QWERTY letter.
     if (key == '-' && state.mode == InputMode.katakana) {
       return state.copyWith(
-        committedKana: state.committedKana + 'ー',
+        committedKana: '${state.committedKana}ー',
         clearSelectedCandidate: true,
       );
     }
@@ -164,7 +164,7 @@ EngineState stepRomajiEngine(EngineState state, String rawKey) {
 
   if (key == '-' && state.romajiBuffer.isEmpty) {
     return state.copyWith(
-      committedKana: state.committedKana + 'ー',
+      committedKana: '${state.committedKana}ー',
       clearSelectedCandidate: true,
     );
   }
