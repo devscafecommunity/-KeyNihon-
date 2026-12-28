@@ -848,6 +848,454 @@
       "context": {"sentence": "テストの ___ が でた。", "gapSentence": "テストの ___ が でた。", "targetSlot": "word", "note": "Saiu o resultado do teste."},
       "ime": {"guidedKeys": ["k", "e", "k", "k", "a"], "candidatePool": ["結果", "結婚", "効果"], "homophones": [], "distractorKana": ["けか"]},
       "hints": {"radical": "結 (concluir) + 果 (fruto/resultado)", "note": "Última palavra: treina o sokuon っ uma última vez."}
+    },
+    {
+      "id": "w_ureshii_001", "lesson": 27, "jlpt": "N3", "pos": "adj", "scriptType": "kanji_kana",
+      "forms": {"kanji": "嬉しい", "hiragana": "うれしい", "katakana": null, "romaji": ["ureshii"], "preferredDisplay": "嬉しい"},
+      "meanings": {"pt": "feliz / contente", "en": "happy"},
+      "context": {"sentence": "あえて ___ です。", "gapSentence": "あえて ___ です。", "targetSlot": "word", "note": "Estou feliz por nos encontrarmos."},
+      "ime": {"guidedKeys": ["u", "r", "e", "s", "h", "i", "i"], "candidatePool": ["嬉しい", "悲しい", "楽しい"], "homophones": [], "distractorKana": ["うれしぃ"]},
+      "hints": {"radical": "心 (coração) à direita", "note": "Segundo bloco N3: vocabulário de emoções."}
+    },
+    {
+      "id": "w_kanashii_001", "lesson": 27, "jlpt": "N3", "pos": "adj", "scriptType": "kanji_kana",
+      "forms": {"kanji": "悲しい", "hiragana": "かなしい", "katakana": null, "romaji": ["kanashii"], "preferredDisplay": "悲しい"},
+      "meanings": {"pt": "triste", "en": "sad"},
+      "context": {"sentence": "その えいがは ___ です。", "gapSentence": "その えいがは ___ です。", "targetSlot": "word", "note": "Esse filme é triste."},
+      "ime": {"guidedKeys": ["k", "a", "n", "a", "s", "h", "i", "i"], "candidatePool": ["悲しい", "嬉しい", "寂しい"], "homophones": [], "distractorKana": ["かなしぃ"]},
+      "hints": {"radical": "心 (coração) em baixo", "note": "Oposto de 嬉しい."}
+    },
+    {
+      "id": "w_sabishii_001", "lesson": 27, "jlpt": "N3", "pos": "adj", "scriptType": "kanji_kana",
+      "forms": {"kanji": "寂しい", "hiragana": "さびしい", "katakana": null, "romaji": ["sabishii"], "preferredDisplay": "寂しい"},
+      "meanings": {"pt": "sozinho / com saudades", "en": "lonely"},
+      "context": {"sentence": "ひとりで ___ 。", "gapSentence": "ひとりで ___ 。", "targetSlot": "word", "note": "Sinto-me só sozinho/a."},
+      "ime": {"guidedKeys": ["s", "a", "b", "i", "s", "h", "i", "i"], "candidatePool": ["寂しい", "悲しい", "嬉しい"], "homophones": [], "distractorKana": ["さみしい"]},
+      "hints": {"radical": "宀 (teto) + 叔", "note": "Também se diz さみしい na fala coloquial."}
+    },
+    {
+      "id": "w_hazukashii_001", "lesson": 27, "jlpt": "N3", "pos": "adj", "scriptType": "kanji_kana",
+      "forms": {"kanji": "恥ずかしい", "hiragana": "はずかしい", "katakana": null, "romaji": ["hazukashii"], "preferredDisplay": "恥ずかしい"},
+      "meanings": {"pt": "envergonhado", "en": "embarrassed"},
+      "context": {"sentence": "まちがえて ___ 。", "gapSentence": "まちがえて ___ 。", "targetSlot": "word", "note": "Enganei-me e fiquei envergonhado/a."},
+      "ime": {"guidedKeys": ["h", "a", "z", "u", "k", "a", "s", "h", "i", "i"], "candidatePool": ["恥ずかしい", "悲しい", "寂しい"], "homophones": [], "distractorKana": ["はづかしい"]},
+      "hints": {"radical": "耳 (orelha) + 心 (coração)", "note": "Fecha o bloco de emoções com adjetivo mais longo."}
+    },
+    {
+      "id": "w_kinchou_001", "lesson": 28, "jlpt": "N3", "pos": "noun", "scriptType": "kanji_kana",
+      "forms": {"kanji": "緊張", "hiragana": "きんちょう", "katakana": null, "romaji": ["kinchou"], "preferredDisplay": "緊張"},
+      "meanings": {"pt": "nervosismo", "en": "nervousness / tension"},
+      "context": {"sentence": "しけんの まえは ___ する。", "gapSentence": "しけんの まえは ___ する。", "targetSlot": "word", "note": "Fico nervoso antes dos exames."},
+      "ime": {"guidedKeys": ["k", "i", "n", "c", "h", "o", "u"], "candidatePool": ["緊張", "安心", "心配"], "homophones": [], "distractorKana": ["きんじょう"]},
+      "hints": {"radical": "糸 (fio) + 臣 + 弓 + 長", "note": null}
+    },
+    {
+      "id": "w_anshin_001", "lesson": 28, "jlpt": "N3", "pos": "noun", "scriptType": "kanji_kana",
+      "forms": {"kanji": "安心", "hiragana": "あんしん", "katakana": null, "romaji": ["anshin"], "preferredDisplay": "安心"},
+      "meanings": {"pt": "alívio / tranquilidade", "en": "relief / peace of mind"},
+      "context": {"sentence": "それを きいて ___ した。", "gapSentence": "それを きいて ___ した。", "targetSlot": "word", "note": "Fiquei aliviado ao ouvir isso."},
+      "ime": {"guidedKeys": ["a", "n", "s", "h", "i", "n"], "candidatePool": ["安心", "緊張", "心配"], "homophones": [], "distractorKana": ["あんじん"]},
+      "hints": {"radical": "安 (segurança) + 心 (coração)", "note": "Oposto de 心配."}
+    },
+    {
+      "id": "w_shinpai_001", "lesson": 28, "jlpt": "N3", "pos": "noun", "scriptType": "kanji_kana",
+      "forms": {"kanji": "心配", "hiragana": "しんぱい", "katakana": null, "romaji": ["shinpai"], "preferredDisplay": "心配"},
+      "meanings": {"pt": "preocupação", "en": "worry"},
+      "context": {"sentence": "___ しないで ください。", "gapSentence": "___ しないで ください。", "targetSlot": "word", "note": "Não se preocupe, por favor."},
+      "ime": {"guidedKeys": ["s", "h", "i", "n", "p", "a", "i"], "candidatePool": ["心配", "安心", "緊張"], "homophones": [], "distractorKana": ["しんばい"]},
+      "hints": {"radical": "心 (coração) + 配 (distribuir)", "note": null}
+    },
+    {
+      "id": "w_kyoumi_001", "lesson": 28, "jlpt": "N3", "pos": "noun", "scriptType": "kanji_kana",
+      "forms": {"kanji": "興味", "hiragana": "きょうみ", "katakana": null, "romaji": ["kyoumi"], "preferredDisplay": "興味"},
+      "meanings": {"pt": "interesse", "en": "interest"},
+      "context": {"sentence": "にほんごに ___ が ある。", "gapSentence": "にほんごに ___ が ある。", "targetSlot": "word", "note": "Tenho interesse em japonês."},
+      "ime": {"guidedKeys": ["k", "y", "o", "u", "m", "i"], "candidatePool": ["興味", "趣味", "意味"], "homophones": [], "distractorKana": ["きょうび"]},
+      "hints": {"radical": "興 (animar) + 味 (sabor/sentido)", "note": "Fecha o bloco de sentimentos/estados."}
+    },
+    {
+      "id": "w_tsutaeru_001", "lesson": 29, "jlpt": "N3", "pos": "verb", "scriptType": "kanji_kana",
+      "forms": {"kanji": "伝える", "hiragana": "つたえる", "katakana": null, "romaji": ["tsutaeru"], "preferredDisplay": "伝える"},
+      "meanings": {"pt": "transmitir / comunicar (algo a alguém)", "en": "to convey (transitive)"},
+      "context": {"sentence": "メッセージを ___ 。", "gapSentence": "メッセージを つた___。", "targetSlot": "okurigana", "note": "Completa a terminação do verbo 'transmitir'."},
+      "ime": {"guidedKeys": ["t", "s", "u", "t", "a", "e", "r", "u"], "candidatePool": ["伝える", "伝わる", "教える"], "homophones": [], "distractorKana": ["つだえる"]},
+      "hints": {"radical": "亻(pessoa) + 云", "note": "Bloco N3: pares transitivo/intransitivo. Forma transitiva (alguém transmite algo)."}
+    },
+    {
+      "id": "w_tsutawaru_001", "lesson": 29, "jlpt": "N3", "pos": "verb", "scriptType": "kanji_kana",
+      "forms": {"kanji": "伝わる", "hiragana": "つたわる", "katakana": null, "romaji": ["tsutawaru"], "preferredDisplay": "伝わる"},
+      "meanings": {"pt": "ser transmitido / propagar-se", "en": "to be conveyed (intransitive)"},
+      "context": {"sentence": "きもちが ___ 。", "gapSentence": "きもちが つた___。", "targetSlot": "okurigana", "note": "O sentimento transmite-se/propaga-se."},
+      "ime": {"guidedKeys": ["t", "s", "u", "t", "a", "w", "a", "r", "u"], "candidatePool": ["伝わる", "伝える", "分かる"], "homophones": [], "distractorKana": ["つたはる"]},
+      "hints": {"radical": "亻(pessoa) + 云", "note": "Forma intransitiva do par (algo transmite-se sozinho)."}
+    },
+    {
+      "id": "w_atsumeru_001", "lesson": 29, "jlpt": "N3", "pos": "verb", "scriptType": "kanji_kana",
+      "forms": {"kanji": "集める", "hiragana": "あつめる", "katakana": null, "romaji": ["atsumeru"], "preferredDisplay": "集める"},
+      "meanings": {"pt": "reunir / colecionar", "en": "to gather (transitive)"},
+      "context": {"sentence": "きってを ___ 。", "gapSentence": "きってを あつ___。", "targetSlot": "okurigana", "note": "Colecionar selos."},
+      "ime": {"guidedKeys": ["a", "t", "s", "u", "m", "e", "r", "u"], "candidatePool": ["集める", "集まる", "止める"], "homophones": [], "distractorKana": ["あずめる"]},
+      "hints": {"radical": "隹 (pássaro) + 木", "note": "Forma transitiva (alguém reúne algo)."}
+    },
+    {
+      "id": "w_atsumaru_001", "lesson": 29, "jlpt": "N3", "pos": "verb", "scriptType": "kanji_kana",
+      "forms": {"kanji": "集まる", "hiragana": "あつまる", "katakana": null, "romaji": ["atsumaru"], "preferredDisplay": "集まる"},
+      "meanings": {"pt": "reunir-se", "en": "to gather (intransitive)"},
+      "context": {"sentence": "みんなが ___ 。", "gapSentence": "みんなが あつ___。", "targetSlot": "okurigana", "note": "Toda a gente se reúne."},
+      "ime": {"guidedKeys": ["a", "t", "s", "u", "m", "a", "r", "u"], "candidatePool": ["集まる", "集める", "始まる"], "homophones": [], "distractorKana": ["あづまる"]},
+      "hints": {"radical": "隹 (pássaro) + 木", "note": "Forma intransitiva do par (as pessoas reúnem-se sozinhas)."}
+    },
+    {
+      "id": "w_akeru_001", "lesson": 30, "jlpt": "N3", "pos": "verb", "scriptType": "kanji_kana",
+      "forms": {"kanji": "開ける", "hiragana": "あける", "katakana": null, "romaji": ["akeru"], "preferredDisplay": "開ける"},
+      "meanings": {"pt": "abrir (algo)", "en": "to open (transitive)"},
+      "context": {"sentence": "まどを ___ 。", "gapSentence": "まどを あ___。", "targetSlot": "okurigana", "note": "Abrir a janela."},
+      "ime": {"guidedKeys": ["a", "k", "e", "r", "u"], "candidatePool": ["開ける", "開く", "閉める"], "homophones": [], "distractorKana": ["あげる"]},
+      "hints": {"radical": "門 (portão) + 开", "note": "Segundo par transitivo/intransitivo: 開ける/開く."}
+    },
+    {
+      "id": "w_aku_001", "lesson": 30, "jlpt": "N3", "pos": "verb", "scriptType": "kanji_kana",
+      "forms": {"kanji": "開く", "hiragana": "あく", "katakana": null, "romaji": ["aku"], "preferredDisplay": "開く"},
+      "meanings": {"pt": "abrir-se", "en": "to open (intransitive)"},
+      "context": {"sentence": "ドアが ___ 。", "gapSentence": "ドアが あ___。", "targetSlot": "okurigana", "note": "A porta abre-se sozinha."},
+      "ime": {"guidedKeys": ["a", "k", "u"], "candidatePool": ["開く", "開ける", "閉まる"], "homophones": [], "distractorKana": ["あぐ"]},
+      "hints": {"radical": "門 (portão) + 开", "note": "Cuidado: 開く também se lê 'hiraku' noutros contextos formais."}
+    },
+    {
+      "id": "w_shimeru_001", "lesson": 30, "jlpt": "N3", "pos": "verb", "scriptType": "kanji_kana",
+      "forms": {"kanji": "閉める", "hiragana": "しめる", "katakana": null, "romaji": ["shimeru"], "preferredDisplay": "閉める"},
+      "meanings": {"pt": "fechar (algo)", "en": "to close (transitive)"},
+      "context": {"sentence": "ドアを ___ 。", "gapSentence": "ドアを し___。", "targetSlot": "okurigana", "note": "Fechar a porta."},
+      "ime": {"guidedKeys": ["s", "h", "i", "m", "e", "r", "u"], "candidatePool": ["閉める", "閉まる", "開ける"], "homophones": [], "distractorKana": ["しねる"]},
+      "hints": {"radical": "門 (portão) + 才", "note": "Terceiro par transitivo/intransitivo: 閉める/閉まる."}
+    },
+    {
+      "id": "w_shimaru_001", "lesson": 30, "jlpt": "N3", "pos": "verb", "scriptType": "kanji_kana",
+      "forms": {"kanji": "閉まる", "hiragana": "しまる", "katakana": null, "romaji": ["shimaru"], "preferredDisplay": "閉まる"},
+      "meanings": {"pt": "fechar-se", "en": "to close (intransitive)"},
+      "context": {"sentence": "みせが ___ 。", "gapSentence": "みせが し___。", "targetSlot": "okurigana", "note": "A loja fecha (sozinha, por horário)."},
+      "ime": {"guidedKeys": ["s", "h", "i", "m", "a", "r", "u"], "candidatePool": ["閉まる", "閉める", "開く"], "homophones": [], "distractorKana": ["しなる"]},
+      "hints": {"radical": "門 (portão) + 才", "note": "Fecha o bloco de pares transitivo/intransitivo."}
+    },
+    {
+      "id": "w_kankyou_001", "lesson": 31, "jlpt": "N3", "pos": "noun", "scriptType": "kanji_kana",
+      "forms": {"kanji": "環境", "hiragana": "かんきょう", "katakana": null, "romaji": ["kankyou"], "preferredDisplay": "環境"},
+      "meanings": {"pt": "ambiente", "en": "environment"},
+      "context": {"sentence": "___ を まもる。", "gapSentence": "___ を まもる。", "targetSlot": "word", "note": "Proteger o ambiente."},
+      "ime": {"guidedKeys": ["k", "a", "n", "k", "y", "o", "u"], "candidatePool": ["環境", "自然", "状況"], "homophones": [], "distractorKana": ["かんぎょう"]},
+      "hints": {"radical": "王 (jade) + 睘 / 土 (terra) + 竟", "note": "Bloco N3: natureza e ambiente."}
+    },
+    {
+      "id": "w_shizen_001", "lesson": 31, "jlpt": "N3", "pos": "noun", "scriptType": "kanji_kana",
+      "forms": {"kanji": "自然", "hiragana": "しぜん", "katakana": null, "romaji": ["shizen"], "preferredDisplay": "自然"},
+      "meanings": {"pt": "natureza", "en": "nature"},
+      "context": {"sentence": "この まちは ___ が おおい。", "gapSentence": "この まちは ___ が おおい。", "targetSlot": "word", "note": "Esta cidade tem muita natureza."},
+      "ime": {"guidedKeys": ["s", "h", "i", "z", "e", "n"], "candidatePool": ["自然", "当然", "天然"], "homophones": [], "distractorKana": ["しぜいん"]},
+      "hints": {"radical": "自 (próprio) + 然 (assim)", "note": "Partilha 然 com 当然."}
+    },
+    {
+      "id": "w_chikyuu_001", "lesson": 31, "jlpt": "N3", "pos": "noun", "scriptType": "kanji_kana",
+      "forms": {"kanji": "地球", "hiragana": "ちきゅう", "katakana": null, "romaji": ["chikyuu"], "preferredDisplay": "地球"},
+      "meanings": {"pt": "Terra (planeta)", "en": "Earth"},
+      "context": {"sentence": "___ は まるい。", "gapSentence": "___ は まるい。", "targetSlot": "word", "note": "A Terra é redonda."},
+      "ime": {"guidedKeys": ["c", "h", "i", "k", "y", "u", "u"], "candidatePool": ["地球", "地図", "野球"], "homophones": [], "distractorKana": ["ちきゅ"]},
+      "hints": {"radical": "土 (terra) + 也 / 王 (jade) + 求", "note": null}
+    },
+    {
+      "id": "w_shigen_001", "lesson": 31, "jlpt": "N3", "pos": "noun", "scriptType": "kanji_kana",
+      "forms": {"kanji": "資源", "hiragana": "しげん", "katakana": null, "romaji": ["shigen"], "preferredDisplay": "資源"},
+      "meanings": {"pt": "recursos", "en": "resources"},
+      "context": {"sentence": "エネルギー ___ が たりない。", "gapSentence": "エネルギー ___ が たりない。", "targetSlot": "word", "note": "Faltam recursos energéticos."},
+      "ime": {"guidedKeys": ["s", "h", "i", "g", "e", "n"], "candidatePool": ["資源", "資本", "財源"], "homophones": [], "distractorKana": ["しけん"]},
+      "hints": {"radical": "貝 (dinheiro) + 原 (origem)", "note": "Fecha o bloco de natureza/ambiente."}
+    },
+    {
+      "id": "w_gijutsu_001", "lesson": 32, "jlpt": "N3", "pos": "noun", "scriptType": "kanji_kana",
+      "forms": {"kanji": "技術", "hiragana": "ぎじゅつ", "katakana": null, "romaji": ["gijutsu"], "preferredDisplay": "技術"},
+      "meanings": {"pt": "tecnologia / técnica", "en": "technology / technique"},
+      "context": {"sentence": "あたらしい ___ を つかう。", "gapSentence": "あたらしい ___ を つかう。", "targetSlot": "word", "note": "Usar uma nova tecnologia."},
+      "ime": {"guidedKeys": ["g", "i", "j", "u", "t", "s", "u"], "candidatePool": ["技術", "科学", "芸術"], "homophones": [], "distractorKana": ["ぎじゅす"]},
+      "hints": {"radical": "扌(mão) + 支 / 行 + 术", "note": "Bloco N3: ciência e sociedade."}
+    },
+    {
+      "id": "w_kagaku_001", "lesson": 32, "jlpt": "N3", "pos": "noun", "scriptType": "kanji_kana",
+      "forms": {"kanji": "科学", "hiragana": "かがく", "katakana": null, "romaji": ["kagaku"], "preferredDisplay": "科学"},
+      "meanings": {"pt": "ciência", "en": "science"},
+      "context": {"sentence": "___ の じっけんを する。", "gapSentence": "___ の じっけんを する。", "targetSlot": "word", "note": "Fazer uma experiência científica."},
+      "ime": {"guidedKeys": ["k", "a", "g", "a", "k", "u"], "candidatePool": ["科学", "化学", "医学"], "homophones": [], "distractorKana": ["かかく"]},
+      "hints": {"radical": "禾 (grão) + 斗 / 学 (aprender)", "note": "Homófono distante de 化学 (química)."}
+    },
+    {
+      "id": "w_hatten_001", "lesson": 32, "jlpt": "N3", "pos": "noun", "scriptType": "kanji_kana",
+      "forms": {"kanji": "発展", "hiragana": "はってん", "katakana": null, "romaji": ["hatten"], "preferredDisplay": "発展"},
+      "meanings": {"pt": "desenvolvimento", "en": "development"},
+      "context": {"sentence": "けいざいの ___ 。", "gapSentence": "けいざいの ___ 。", "targetSlot": "word", "note": "Desenvolvimento económico."},
+      "ime": {"guidedKeys": ["h", "a", "t", "t", "e", "n"], "candidatePool": ["発展", "発見", "発表"], "homophones": [], "distractorKana": ["はてん"]},
+      "hints": {"radical": "発 (emitir) + 展 (expandir)", "note": "Treina o sokuon っ antes de て."}
+    },
+    {
+      "id": "w_eikyou_001", "lesson": 32, "jlpt": "N3", "pos": "noun", "scriptType": "kanji_kana",
+      "forms": {"kanji": "影響", "hiragana": "えいきょう", "katakana": null, "romaji": ["eikyou"], "preferredDisplay": "影響"},
+      "meanings": {"pt": "influência", "en": "influence"},
+      "context": {"sentence": "てんきの ___ 。", "gapSentence": "てんきの ___ 。", "targetSlot": "word", "note": "A influência do tempo (meteorológico)."},
+      "ime": {"guidedKeys": ["e", "i", "k", "y", "o", "u"], "candidatePool": ["影響", "印象", "反応"], "homophones": [], "distractorKana": ["えいきょ"]},
+      "hints": {"radical": "景 (paisagem) + 彡 / 郷 (vila) + 音", "note": "Fecha o bloco de ciência/sociedade."}
+    },
+    {
+      "id": "w_kaigi_001", "lesson": 33, "jlpt": "N3", "pos": "noun", "scriptType": "kanji_kana",
+      "forms": {"kanji": "会議", "hiragana": "かいぎ", "katakana": null, "romaji": ["kaigi"], "preferredDisplay": "会議"},
+      "meanings": {"pt": "reunião", "en": "meeting"},
+      "context": {"sentence": "きょうは ___ が ある。", "gapSentence": "きょうは ___ が ある。", "targetSlot": "word", "note": "Hoje há uma reunião."},
+      "ime": {"guidedKeys": ["k", "a", "i", "g", "i"], "candidatePool": ["会議", "会社", "議員"], "homophones": [], "distractorKana": ["かいき"]},
+      "hints": {"radical": "会 (reunir) + 議 (discutir)", "note": "Bloco N3: trabalho e negócios."}
+    },
+    {
+      "id": "w_keiyaku_001", "lesson": 33, "jlpt": "N3", "pos": "noun", "scriptType": "kanji_kana",
+      "forms": {"kanji": "契約", "hiragana": "けいやく", "katakana": null, "romaji": ["keiyaku"], "preferredDisplay": "契約"},
+      "meanings": {"pt": "contrato", "en": "contract"},
+      "context": {"sentence": "___ を むすぶ。", "gapSentence": "___ を むすぶ。", "targetSlot": "word", "note": "Assinar/celebrar um contrato."},
+      "ime": {"guidedKeys": ["k", "e", "i", "y", "a", "k", "u"], "candidatePool": ["契約", "予約", "約束"], "homophones": [], "distractorKana": ["けいやぐ"]},
+      "hints": {"radical": "大 + 刀 / 糸 (fio) + 勺", "note": "Partilha 約 com 予約 e 約束."}
+    },
+    {
+      "id": "w_kyuuryou_001", "lesson": 33, "jlpt": "N3", "pos": "noun", "scriptType": "kanji_kana",
+      "forms": {"kanji": "給料", "hiragana": "きゅうりょう", "katakana": null, "romaji": ["kyuuryou"], "preferredDisplay": "給料"},
+      "meanings": {"pt": "salário", "en": "salary"},
+      "context": {"sentence": "こんげつの ___ が はいった。", "gapSentence": "こんげつの ___ が はいった。", "targetSlot": "word", "note": "O salário deste mês chegou."},
+      "ime": {"guidedKeys": ["k", "y", "u", "u", "r", "y", "o", "u"], "candidatePool": ["給料", "給食", "料金"], "homophones": [], "distractorKana": ["きゅりょう"]},
+      "hints": {"radical": "糸 (fio) + 合 / 米 (arroz) + 斗", "note": "Dois yōon seguidos: きゅう + りょう."}
+    },
+    {
+      "id": "w_zangyou_001", "lesson": 33, "jlpt": "N3", "pos": "noun", "scriptType": "kanji_kana",
+      "forms": {"kanji": "残業", "hiragana": "ざんぎょう", "katakana": null, "romaji": ["zangyou"], "preferredDisplay": "残業"},
+      "meanings": {"pt": "horas extra", "en": "overtime"},
+      "context": {"sentence": "きょうは ___ です。", "gapSentence": "きょうは ___ です。", "targetSlot": "word", "note": "Hoje tenho horas extra."},
+      "ime": {"guidedKeys": ["z", "a", "n", "g", "y", "o", "u"], "candidatePool": ["残業", "授業", "卒業"], "homophones": [], "distractorKana": ["さんぎょう"]},
+      "hints": {"radical": "残 (restar) + 業 (trabalho)", "note": "Fecha o bloco de trabalho/negócios."}
+    },
+    {
+      "id": "w_yotei_001", "lesson": 34, "jlpt": "N3", "pos": "noun", "scriptType": "kanji_kana",
+      "forms": {"kanji": "予定", "hiragana": "よてい", "katakana": null, "romaji": ["yotei"], "preferredDisplay": "予定"},
+      "meanings": {"pt": "plano / agenda", "en": "schedule"},
+      "context": {"sentence": "あしたの ___ は なんですか。", "gapSentence": "あしたの ___ は なんですか。", "targetSlot": "word", "note": "Qual é o plano de amanhã?"},
+      "ime": {"guidedKeys": ["y", "o", "t", "e", "i"], "candidatePool": ["予定", "予約", "決定"], "homophones": [], "distractorKana": ["よってい"]},
+      "hints": {"radical": "予 (antecipar) + 定 (decidir)", "note": "Revisão final N3: mistura tudo o que aprendeste."}
+    },
+    {
+      "id": "w_junbi_001", "lesson": 34, "jlpt": "N3", "pos": "noun", "scriptType": "kanji_kana",
+      "forms": {"kanji": "準備", "hiragana": "じゅんび", "katakana": null, "romaji": ["junbi"], "preferredDisplay": "準備"},
+      "meanings": {"pt": "preparação", "en": "preparation"},
+      "context": {"sentence": "りょこうの ___ を する。", "gapSentence": "りょこうの ___ を する。", "targetSlot": "word", "note": "Fazer os preparativos da viagem."},
+      "ime": {"guidedKeys": ["j", "u", "n", "b", "i"], "candidatePool": ["準備", "設備", "装備"], "homophones": [], "distractorKana": ["じゅび"]},
+      "hints": {"radical": "氵(água) + 隹 / 亻(pessoa) + 備", "note": null}
+    },
+    {
+      "id": "w_sanka_001", "lesson": 34, "jlpt": "N3", "pos": "noun", "scriptType": "kanji_kana",
+      "forms": {"kanji": "参加", "hiragana": "さんか", "katakana": null, "romaji": ["sanka"], "preferredDisplay": "参加"},
+      "meanings": {"pt": "participação", "en": "participation"},
+      "context": {"sentence": "イベントに ___ する。", "gapSentence": "イベントに ___ する。", "targetSlot": "word", "note": "Participar num evento."},
+      "ime": {"guidedKeys": ["s", "a", "n", "k", "a"], "candidatePool": ["参加", "参考", "追加"], "homophones": [], "distractorKana": ["さんが"]},
+      "hints": {"radical": "参 (visitar) + 加 (adicionar)", "note": null}
+    },
+    {
+      "id": "w_setsumei_001", "lesson": 34, "jlpt": "N3", "pos": "noun", "scriptType": "kanji_kana",
+      "forms": {"kanji": "説明", "hiragana": "せつめい", "katakana": null, "romaji": ["setsumei"], "preferredDisplay": "説明"},
+      "meanings": {"pt": "explicação", "en": "explanation"},
+      "context": {"sentence": "もういちど ___ して ください。", "gapSentence": "もういちど ___ して ください。", "targetSlot": "word", "note": "Explique mais uma vez, por favor."},
+      "ime": {"guidedKeys": ["s", "e", "t", "s", "u", "m", "e", "i"], "candidatePool": ["説明", "発明", "証明"], "homophones": [], "distractorKana": ["せつめえ"]},
+      "hints": {"radical": "言 (palavra) + 兌 / 明 (claro)", "note": "Última palavra do segundo bloco N3."}
+    },
+    {
+      "id": "w_zouka_001", "lesson": 35, "jlpt": "N2", "pos": "noun", "scriptType": "kanji_kana",
+      "forms": {"kanji": "増加", "hiragana": "ぞうか", "katakana": null, "romaji": ["zouka"], "preferredDisplay": "増加"},
+      "meanings": {"pt": "aumento", "en": "increase"},
+      "context": {"sentence": "じんこうの ___ 。", "gapSentence": "じんこうの ___ 。", "targetSlot": "word", "note": "Aumento da população."},
+      "ime": {"guidedKeys": ["z", "o", "u", "k", "a"], "candidatePool": ["増加", "減少", "追加"], "homophones": [], "distractorKana": ["そうか"]},
+      "hints": {"radical": "土 (terra) + 曽 / 力 (força)", "note": "Primeiro bloco N2: estatística e economia."}
+    },
+    {
+      "id": "w_genshou_001", "lesson": 35, "jlpt": "N2", "pos": "noun", "scriptType": "kanji_kana",
+      "forms": {"kanji": "減少", "hiragana": "げんしょう", "katakana": null, "romaji": ["genshou"], "preferredDisplay": "減少"},
+      "meanings": {"pt": "diminuição", "en": "decrease"},
+      "context": {"sentence": "うりあげの ___ 。", "gapSentence": "うりあげの ___ 。", "targetSlot": "word", "note": "Diminuição das vendas."},
+      "ime": {"guidedKeys": ["g", "e", "n", "s", "h", "o", "u"], "candidatePool": ["減少", "増加", "現象"], "homophones": [], "distractorKana": ["げんそう"]},
+      "hints": {"radical": "氵(água) + 咸 / 小 (pequeno)", "note": "Oposto de 増加."}
+    },
+    {
+      "id": "w_kaizen_001", "lesson": 35, "jlpt": "N2", "pos": "noun", "scriptType": "kanji_kana",
+      "forms": {"kanji": "改善", "hiragana": "かいぜん", "katakana": null, "romaji": ["kaizen"], "preferredDisplay": "改善"},
+      "meanings": {"pt": "melhoria", "en": "improvement"},
+      "context": {"sentence": "せいさんの ___ 。", "gapSentence": "せいさんの ___ 。", "targetSlot": "word", "note": "Melhoria da produção."},
+      "ime": {"guidedKeys": ["k", "a", "i", "z", "e", "n"], "candidatePool": ["改善", "改良", "改正"], "homophones": [], "distractorKana": ["かいせん"]},
+      "hints": {"radical": "攵 (bater) + 己 / 羊 (ovelha)", "note": null}
+    },
+    {
+      "id": "w_taisaku_001", "lesson": 35, "jlpt": "N2", "pos": "noun", "scriptType": "kanji_kana",
+      "forms": {"kanji": "対策", "hiragana": "たいさく", "katakana": null, "romaji": ["taisaku"], "preferredDisplay": "対策"},
+      "meanings": {"pt": "medida / contramedida", "en": "countermeasure"},
+      "context": {"sentence": "じしんの ___ を かんがえる。", "gapSentence": "じしんの ___ を かんがえる。", "targetSlot": "word", "note": "Pensar em medidas contra terramotos."},
+      "ime": {"guidedKeys": ["t", "a", "i", "s", "a", "k", "u"], "candidatePool": ["対策", "対応", "政策"], "homophones": [], "distractorKana": ["たいざく"]},
+      "hints": {"radical": "寸 (medida) + 竹 (bambu)", "note": "Fecha o primeiro bloco N2."}
+    },
+    {
+      "id": "w_keikou_001", "lesson": 36, "jlpt": "N2", "pos": "noun", "scriptType": "kanji_kana",
+      "forms": {"kanji": "傾向", "hiragana": "けいこう", "katakana": null, "romaji": ["keikou"], "preferredDisplay": "傾向"},
+      "meanings": {"pt": "tendência", "en": "tendency"},
+      "context": {"sentence": "さいきんの ___ 。", "gapSentence": "さいきんの ___ 。", "targetSlot": "word", "note": "A tendência recente."},
+      "ime": {"guidedKeys": ["k", "e", "i", "k", "o", "u"], "candidatePool": ["傾向", "方向", "意向"], "homophones": [], "distractorKana": ["けえこう"]},
+      "hints": {"radical": "亻(pessoa) + 頃 / 向 (direção)", "note": "Segundo bloco N2: análise e abstração."}
+    },
+    {
+      "id": "w_joukyou_001", "lesson": 36, "jlpt": "N2", "pos": "noun", "scriptType": "kanji_kana",
+      "forms": {"kanji": "状況", "hiragana": "じょうきょう", "katakana": null, "romaji": ["joukyou"], "preferredDisplay": "状況"},
+      "meanings": {"pt": "situação", "en": "situation"},
+      "context": {"sentence": "いまの ___ を おしえて。", "gapSentence": "いまの ___ を おしえて。", "targetSlot": "word", "note": "Diz-me a situação atual."},
+      "ime": {"guidedKeys": ["j", "o", "u", "k", "y", "o", "u"], "candidatePool": ["状況", "状態", "環境"], "homophones": [], "distractorKana": ["じょうきょ"]},
+      "hints": {"radical": "犬 (cão) + 爿 / 水 (água) + 兄", "note": null}
+    },
+    {
+      "id": "w_genin_001", "lesson": 36, "jlpt": "N2", "pos": "noun", "scriptType": "kanji_kana",
+      "forms": {"kanji": "原因", "hiragana": "げんいん", "katakana": null, "romaji": ["gen'in"], "preferredDisplay": "原因"},
+      "meanings": {"pt": "causa", "en": "cause"},
+      "context": {"sentence": "じこの ___ を しらべる。", "gapSentence": "じこの ___ を しらべる。", "targetSlot": "word", "note": "Investigar a causa do acidente."},
+      "ime": {"guidedKeys": ["g", "e", "n", "'", "i", "n"], "candidatePool": ["原因", "結果", "要因"], "homophones": [], "distractorKana": ["げにん"]},
+      "hints": {"radical": "原 (origem) + 因 (causa)", "note": "Usa o apóstrofo depois de 'gen' para separar ん de い, senão sai げに ao invés de げんい."}
+    },
+    {
+      "id": "w_ketsuron_001", "lesson": 36, "jlpt": "N2", "pos": "noun", "scriptType": "kanji_kana",
+      "forms": {"kanji": "結論", "hiragana": "けつろん", "katakana": null, "romaji": ["ketsuron"], "preferredDisplay": "結論"},
+      "meanings": {"pt": "conclusão", "en": "conclusion"},
+      "context": {"sentence": "かいぎの ___ 。", "gapSentence": "かいぎの ___ 。", "targetSlot": "word", "note": "A conclusão da reunião."},
+      "ime": {"guidedKeys": ["k", "e", "t", "s", "u", "r", "o", "n"], "candidatePool": ["結論", "結果", "議論"], "homophones": [], "distractorKana": ["けつろう"]},
+      "hints": {"radical": "糸 (fio) + 吉 / 言 (palavra) + 侖", "note": "Fecha o segundo bloco N2."}
+    },
+    {
+      "id": "w_sasaeru_001", "lesson": 37, "jlpt": "N2", "pos": "verb", "scriptType": "kanji_kana",
+      "forms": {"kanji": "支える", "hiragana": "ささえる", "katakana": null, "romaji": ["sasaeru"], "preferredDisplay": "支える"},
+      "meanings": {"pt": "apoiar / sustentar", "en": "to support"},
+      "context": {"sentence": "かぞくを ___ 。", "gapSentence": "かぞくを ささ___。", "targetSlot": "okurigana", "note": "Completa a terminação do verbo 'apoiar'."},
+      "ime": {"guidedKeys": ["s", "a", "s", "a", "e", "r", "u"], "candidatePool": ["支える", "助ける", "守る"], "homophones": [], "distractorKana": ["さざえる"]},
+      "hints": {"radical": "十 (dez) + 又", "note": "Terceiro bloco N2: verbos abstratos."}
+    },
+    {
+      "id": "w_iji_001", "lesson": 37, "jlpt": "N2", "pos": "noun", "scriptType": "kanji_kana",
+      "forms": {"kanji": "維持", "hiragana": "いじ", "katakana": null, "romaji": ["iji"], "preferredDisplay": "維持"},
+      "meanings": {"pt": "manutenção", "en": "maintenance"},
+      "context": {"sentence": "けんこうを ___ する。", "gapSentence": "けんこうを ___ する。", "targetSlot": "word", "note": "Manter a saúde."},
+      "ime": {"guidedKeys": ["i", "j", "i"], "candidatePool": ["維持", "支持", "保持"], "homophones": [], "distractorKana": ["いぢ"]},
+      "hints": {"radical": "糸 (fio) + 隹 / 扌(mão) + 寺", "note": "Usa-se com する: 維持する."}
+    },
+    {
+      "id": "w_kaiketsu_001", "lesson": 37, "jlpt": "N2", "pos": "noun", "scriptType": "kanji_kana",
+      "forms": {"kanji": "解決", "hiragana": "かいけつ", "katakana": null, "romaji": ["kaiketsu"], "preferredDisplay": "解決"},
+      "meanings": {"pt": "resolução", "en": "solution / resolution"},
+      "context": {"sentence": "もんだいの ___ 。", "gapSentence": "もんだいの ___ 。", "targetSlot": "word", "note": "A resolução do problema."},
+      "ime": {"guidedKeys": ["k", "a", "i", "k", "e", "t", "s", "u"], "candidatePool": ["解決", "決定", "解答"], "homophones": [], "distractorKana": ["かいげつ"]},
+      "hints": {"radical": "角 (canto) + 刀 + 牛 / 氵(água) + 夬", "note": null}
+    },
+    {
+      "id": "w_jitsugen_001", "lesson": 37, "jlpt": "N2", "pos": "noun", "scriptType": "kanji_kana",
+      "forms": {"kanji": "実現", "hiragana": "じつげん", "katakana": null, "romaji": ["jitsugen"], "preferredDisplay": "実現"},
+      "meanings": {"pt": "realização / concretização", "en": "realization"},
+      "context": {"sentence": "ゆめの ___ 。", "gapSentence": "ゆめの ___ 。", "targetSlot": "word", "note": "A realização do sonho."},
+      "ime": {"guidedKeys": ["j", "i", "t", "s", "u", "g", "e", "n"], "candidatePool": ["実現", "表現", "出現"], "homophones": [], "distractorKana": ["じつけん"]},
+      "hints": {"radical": "宀 (teto) + 貫 / 王 (jade) + 見", "note": "Fecha o terceiro bloco N2."}
+    },
+    {
+      "id": "w_kentou_001", "lesson": 38, "jlpt": "N2", "pos": "noun", "scriptType": "kanji_kana",
+      "forms": {"kanji": "検討", "hiragana": "けんとう", "katakana": null, "romaji": ["kentou"], "preferredDisplay": "検討"},
+      "meanings": {"pt": "análise / consideração", "en": "consideration"},
+      "context": {"sentence": "けいかくを ___ する。", "gapSentence": "けいかくを ___ する。", "targetSlot": "word", "note": "Analisar o plano."},
+      "ime": {"guidedKeys": ["k", "e", "n", "t", "o", "u"], "candidatePool": ["検討", "検査", "討論"], "homophones": [], "distractorKana": ["けんどう"]},
+      "hints": {"radical": "木 (madeira) + 僉 / 言 (palavra) + 寸", "note": "Quarto bloco N2: decisões e propostas."}
+    },
+    {
+      "id": "w_handan_001", "lesson": 38, "jlpt": "N2", "pos": "noun", "scriptType": "kanji_kana",
+      "forms": {"kanji": "判断", "hiragana": "はんだん", "katakana": null, "romaji": ["handan"], "preferredDisplay": "判断"},
+      "meanings": {"pt": "julgamento / decisão", "en": "judgment"},
+      "context": {"sentence": "じぶんで ___ する。", "gapSentence": "じぶんで ___ する。", "targetSlot": "word", "note": "Decidir por conta própria."},
+      "ime": {"guidedKeys": ["h", "a", "n", "d", "a", "n"], "candidatePool": ["判断", "決断", "診断"], "homophones": [], "distractorKana": ["はんたん"]},
+      "hints": {"radical": "刀 (espada) + 半 / 斤 (machado)", "note": null}
+    },
+    {
+      "id": "w_chousei_001", "lesson": 38, "jlpt": "N2", "pos": "noun", "scriptType": "kanji_kana",
+      "forms": {"kanji": "調整", "hiragana": "ちょうせい", "katakana": null, "romaji": ["chousei"], "preferredDisplay": "調整"},
+      "meanings": {"pt": "ajuste", "en": "adjustment"},
+      "context": {"sentence": "よていの ___ 。", "gapSentence": "よていの ___ 。", "targetSlot": "word", "note": "O ajuste do horário."},
+      "ime": {"guidedKeys": ["c", "h", "o", "u", "s", "e", "i"], "candidatePool": ["調整", "調査", "整理"], "homophones": [], "distractorKana": ["ちょせい"]},
+      "hints": {"radical": "言 (palavra) + 周 / 束 + 攵", "note": null}
+    },
+    {
+      "id": "w_teian_001", "lesson": 38, "jlpt": "N2", "pos": "noun", "scriptType": "kanji_kana",
+      "forms": {"kanji": "提案", "hiragana": "ていあん", "katakana": null, "romaji": ["teian"], "preferredDisplay": "提案"},
+      "meanings": {"pt": "proposta", "en": "proposal"},
+      "context": {"sentence": "あたらしい ___ を する。", "gapSentence": "あたらしい ___ を する。", "targetSlot": "word", "note": "Fazer uma nova proposta."},
+      "ime": {"guidedKeys": ["t", "e", "i", "a", "n"], "candidatePool": ["提案", "提出", "案内"], "homophones": [], "distractorKana": ["ていあ"]},
+      "hints": {"radical": "扌(mão) + 是 / 女 (mulher) + 木", "note": "Fecha o quarto bloco N2."}
+    },
+    {
+      "id": "w_aimai_001", "lesson": 39, "jlpt": "N2", "pos": "adj", "scriptType": "kanji_kana",
+      "forms": {"kanji": "曖昧", "hiragana": "あいまい", "katakana": null, "romaji": ["aimai"], "preferredDisplay": "曖昧"},
+      "meanings": {"pt": "ambíguo", "en": "ambiguous"},
+      "context": {"sentence": "その こたえは ___ です。", "gapSentence": "その こたえは ___ です。", "targetSlot": "word", "note": "Essa resposta é ambígua."},
+      "ime": {"guidedKeys": ["a", "i", "m", "a", "i"], "candidatePool": ["曖昧", "明確", "単純"], "homophones": [], "distractorKana": ["あいまえ"]},
+      "hints": {"radical": "日 (sol) duplicado nos dois kanjis", "note": "Último bloco N2: adjetivos abstratos."}
+    },
+    {
+      "id": "w_tanjun_001", "lesson": 39, "jlpt": "N2", "pos": "adj", "scriptType": "kanji_kana",
+      "forms": {"kanji": "単純", "hiragana": "たんじゅん", "katakana": null, "romaji": ["tanjun"], "preferredDisplay": "単純"},
+      "meanings": {"pt": "simples (ideia abstrata)", "en": "simple (plain)"},
+      "context": {"sentence": "はなしは ___ です。", "gapSentence": "はなしは ___ です。", "targetSlot": "word", "note": "A história é simples."},
+      "ime": {"guidedKeys": ["t", "a", "n", "j", "u", "n"], "candidatePool": ["単純", "簡単", "複雑"], "homophones": [], "distractorKana": ["たんしゅん"]},
+      "hints": {"radical": "単 (único) + 糸 (fio)", "note": "Nuance diferente de 簡単 (simples/fácil de fazer)."}
+    },
+    {
+      "id": "w_shinkoku_001", "lesson": 39, "jlpt": "N2", "pos": "adj", "scriptType": "kanji_kana",
+      "forms": {"kanji": "深刻", "hiragana": "しんこく", "katakana": null, "romaji": ["shinkoku"], "preferredDisplay": "深刻"},
+      "meanings": {"pt": "sério / grave", "en": "serious"},
+      "context": {"sentence": "それは ___ な もんだいだ。", "gapSentence": "それは ___ な もんだいだ。", "targetSlot": "word", "note": "Isso é um problema grave."},
+      "ime": {"guidedKeys": ["s", "h", "i", "n", "k", "o", "k", "u"], "candidatePool": ["深刻", "真剣", "重大"], "homophones": [], "distractorKana": ["しんごく"]},
+      "hints": {"radical": "氵(água) + 深 / 刀 (espada) + 亥", "note": null}
+    },
+    {
+      "id": "w_meikaku_001", "lesson": 39, "jlpt": "N2", "pos": "adj", "scriptType": "kanji_kana",
+      "forms": {"kanji": "明確", "hiragana": "めいかく", "katakana": null, "romaji": ["meikaku"], "preferredDisplay": "明確"},
+      "meanings": {"pt": "claro / explícito", "en": "clear / definite"},
+      "context": {"sentence": "もっと ___ に いって。", "gapSentence": "もっと ___ に いって。", "targetSlot": "word", "note": "Diz de forma mais clara."},
+      "ime": {"guidedKeys": ["m", "e", "i", "k", "a", "k", "u"], "candidatePool": ["明確", "曖昧", "正確"], "homophones": [], "distractorKana": ["めいがく"]},
+      "hints": {"radical": "明 (claro) + 石 (pedra) + 隺", "note": "Oposto de 曖昧. Fecha o bloco de adjetivos abstratos."}
+    },
+    {
+      "id": "w_seichou_001", "lesson": 40, "jlpt": "N2", "pos": "noun", "scriptType": "kanji_kana",
+      "forms": {"kanji": "成長", "hiragana": "せいちょう", "katakana": null, "romaji": ["seichou"], "preferredDisplay": "成長"},
+      "meanings": {"pt": "crescimento", "en": "growth"},
+      "context": {"sentence": "こどもの ___ 。", "gapSentence": "こどもの ___ 。", "targetSlot": "word", "note": "O crescimento da criança."},
+      "ime": {"guidedKeys": ["s", "e", "i", "c", "h", "o", "u"], "candidatePool": ["成長", "成功", "成果"], "homophones": [], "distractorKana": ["せちょう"]},
+      "hints": {"radical": "成 (tornar-se) + 長 (longo/crescer)", "note": "Lição final: mistura tudo o que aprendeste em N5-N2."}
+    },
+    {
+      "id": "w_chousen_001", "lesson": 40, "jlpt": "N2", "pos": "noun", "scriptType": "kanji_kana",
+      "forms": {"kanji": "挑戦", "hiragana": "ちょうせん", "katakana": null, "romaji": ["chousen"], "preferredDisplay": "挑戦"},
+      "meanings": {"pt": "desafio", "en": "challenge"},
+      "context": {"sentence": "あたらしい ___ を する。", "gapSentence": "あたらしい ___ を する。", "targetSlot": "word", "note": "Enfrentar um novo desafio."},
+      "ime": {"guidedKeys": ["c", "h", "o", "u", "s", "e", "n"], "candidatePool": ["挑戦", "挑発", "作戦"], "homophones": [], "distractorKana": ["ちょせん"]},
+      "hints": {"radical": "扌(mão) + 兆 / 戈 (lança)", "note": null}
+    },
+    {
+      "id": "w_tassei_001", "lesson": 40, "jlpt": "N2", "pos": "noun", "scriptType": "kanji_kana",
+      "forms": {"kanji": "達成", "hiragana": "たっせい", "katakana": null, "romaji": ["tassei"], "preferredDisplay": "達成"},
+      "meanings": {"pt": "realização (de um objetivo)", "en": "achievement"},
+      "context": {"sentence": "もくひょうの ___ 。", "gapSentence": "もくひょうの ___ 。", "targetSlot": "word", "note": "A realização do objetivo."},
+      "ime": {"guidedKeys": ["t", "a", "s", "s", "e", "i"], "candidatePool": ["達成", "成長", "完成"], "homophones": [], "distractorKana": ["たせい"]},
+      "hints": {"radical": "辶 (caminhar) + 幸 / 成 (tornar-se)", "note": "Treina o sokuon っ uma última vez."}
+    },
+    {
+      "id": "w_kokufuku_001", "lesson": 40, "jlpt": "N2", "pos": "verb", "scriptType": "kanji_kana",
+      "forms": {"kanji": "克服", "hiragana": "こくふく", "katakana": null, "romaji": ["kokufuku"], "preferredDisplay": "克服"},
+      "meanings": {"pt": "superar (uma dificuldade)", "en": "to overcome"},
+      "context": {"sentence": "こんなんを ___ する。", "gapSentence": "こんなんを ___ する。", "targetSlot": "word", "note": "Superar uma dificuldade."},
+      "ime": {"guidedKeys": ["k", "o", "k", "u", "f", "u", "k", "u"], "candidatePool": ["克服", "征服", "服従"], "homophones": [], "distractorKana": ["こくぶく"]},
+      "hints": {"radical": "十 + 兄 / 月 (carne) + 艮", "note": "Última palavra do KeyNihon 1.0 — parabéns por chegares até aqui!"}
     }
   ]
 }
