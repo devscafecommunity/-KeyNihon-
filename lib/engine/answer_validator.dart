@@ -78,8 +78,12 @@ class ValidationResult {
 
 int _levenshtein(String a, String b) {
   final dp = List.generate(a.length + 1, (i) => List.filled(b.length + 1, 0));
-  for (var i = 0; i <= a.length; i++) dp[i][0] = i;
-  for (var j = 0; j <= b.length; j++) dp[0][j] = j;
+  for (var i = 0; i <= a.length; i++) {
+    dp[i][0] = i;
+  }
+  for (var j = 0; j <= b.length; j++) {
+    dp[0][j] = j;
+  }
   for (var i = 1; i <= a.length; i++) {
     for (var j = 1; j <= b.length; j++) {
       final cost = a[i - 1] == b[j - 1] ? 0 : 1;
