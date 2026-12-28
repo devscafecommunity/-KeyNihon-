@@ -14,14 +14,16 @@ teu próprio teclado, não escolhendo entre opções de múltipla escolha.
 - Filtro de candidatos de kanji com scaffolding por lição (3 → 5 → 8+).
 - Agendador SRS simplificado (inspirado em SM-2) ligado ao resultado da
   validação (`lib/engine/srs_scheduler.dart`).
-- Banco de 40 palavras (N5) cobrindo 10 lições: kanji básicos, saudações em
-  hiragana, adjetivos, verbos com okurigana, vocabulário katakana e
-  homófonos clássicos (橋/箸, 紙/神/髪, 川/皮, 雨/飴) — `assets/data/word_bank.json`.
-- Teclado próprio com 3 skins (Romaji QWERTY, grelha Hiragana, grelha
-  Katakana) partilhando o mesmo contrato de callbacks.
+- Banco de 104 palavras cobrindo 26 lições em 3 níveis JLPT (N5 → N4 → N3):
+  kanji básicos, saudações em hiragana, adjetivos, verbos com okurigana,
+  vocabulário katakana, homófonos clássicos (橋/箸, 紙/神/髪, 川/皮, 雨/飴,
+  聞く/効く/利く, 帰る/変える/替える), kanji com múltiplas leituras (生, 行) e
+  vocabulário N3 de sociedade/expressões — `assets/data/word_bank.json`.
 - Progressão de lições com 4 níveis (guiado → scaffolding → pista → memória
-  pura), ecrã de revisão espaçada (SRS) e persistência local
-  (`shared_preferences`).
+  pura) que **se repete a cada novo bloco JLPT**: lições 1-10 (N5), 11-18
+  (N4) e 19-26 (N3) reiniciam a escada de dificuldade mesmo com vocabulário
+  objetivamente mais difícil (`lib/engine/lesson_level.dart`). Ecrã de
+  revisão espaçada (SRS) e persistência local (`shared_preferences`).
 
 ## Mockups
 
